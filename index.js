@@ -1,4 +1,4 @@
-﻿const express = require('express');
+const express = require('express');
 const axios = require('axios');
 const app = express();
 
@@ -14,7 +14,7 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(Server started on port $PORT);
+    console.log(`Server started on port ${PORT}`);
     startBot();
 });
 
@@ -25,7 +25,7 @@ function startBot() {
     setInterval(() => {
         const seconds = new Date().getSeconds();
         if (seconds === 3 || seconds === 33) {
-            console.log([Timer Trigger] Fetching data at $secondss...);
+            console.log(`[Timer Trigger] Fetching data at ${seconds}s...`);
             fetchMicroworkers();
         }
     }, 1000);
