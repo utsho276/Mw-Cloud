@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3000;
 const FIREBASE_URL = "https://utsho-campaign-manager-pro-default-rtdb.asia-southeast1.firebasedatabase.app/jobs.json";
 
 // User's Login Cookie
-const MW_COOKIE = "butter_rac=bf728eb236b6024e7227ab31132ff0e8; ScreenY=1018; ScreenX=1292; PHPSESSID=u9kh4fentobaqjhg1snva4epts"; 
+const MW_COOKIE = "butter_rac=bf728eb236b6024e7227ab31132ff0e8; ScreenY=1018; ScreenX=1292; PHPSESSID=4vrdtgtg5818af0kv06t9k4khc"; 
 
 app.get('/', (req, res) => {
     res.send('MW Cloud Scraper is running 24/7!');
