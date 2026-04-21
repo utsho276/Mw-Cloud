@@ -47,6 +47,8 @@ async function fetchMicroworkersAndPush() {
 
         // HTML থেকে ডাটা স্ক্র্যাপ
         const $ = cheerio.load(response.data);
+        console.log("Page Title:", $('title').text().trim());
+        
         let jobs = [];
 
         $('.table-responsive table tbody tr').each((index, element) => {
