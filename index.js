@@ -38,7 +38,7 @@ async function fetchMicroworkersAndPush() {
 
     try {
         console.log("Sending request to Microworkers...");
-        const response = await axios.get('https://ttv.microworkers.com/dotask/info/', {
+        const response = await axios.get('https://www.microworkers.com/jobs.php?Filter=no&Sort=NEWEST&Id_category=09', {
             headers: {
                 'Cookie': MW_COOKIE,
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36'
